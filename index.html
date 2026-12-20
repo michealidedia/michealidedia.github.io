@@ -21,7 +21,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Anthony Micheal Idedia">
 <meta property="og:title" content="Anthony Micheal Idedia | Monitoring, Evaluation and Research">
-<meta property="og:description" content="Field lead and trainer on a UNICEF and WFP study, M&amp;E framework work for WimBiz, and a system that turns Hausa interview recordings into checked English transcripts.">
+<meta property="og:description" content="Field team recruitment and training on a UNICEF and WFP study, the M&amp;E framework and dashboards for WimBiz, the Nigeria impact investment market study, and the systems behind them.">
 <meta property="og:url" content="https://michealidedia.github.io/">
 <meta property="og:image" content="https://michealidedia.github.io/assets/share-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -255,6 +255,13 @@ figcaption{font-family:var(--sans);font-size:.79rem;color:var(--muted);line-heig
 .shot-single:not(.ph) .pic{display:inline-block;max-width:100%}
 .shot-single:not(.ph) .pic img{width:auto;max-width:100%}
 .feature .shots.stack .pic{border-color:rgba(255,255,255,.18)}
+/* side-by-side photos of different shapes, sharing one height */
+.shots.row{display:flex;gap:16px;align-items:flex-start;margin:22px 0 8px}
+.shots.row figure{flex:var(--r) 1 0;min-width:0}
+.shots.row .pic{aspect-ratio:var(--ar)}
+.shots.row .pic img,.shots.row .pic video{width:100%;height:100%;object-fit:cover;display:block}
+.shots.row.narrow{max-width:600px}
+@media (max-width:640px){.shots.row{flex-direction:column}.shots.row figure{width:100%}}
 
 /* ---------------- engagement blocks ---------------- */
 .eng{border-top:1px solid var(--rule);padding:36px 0 6px}
@@ -388,7 +395,7 @@ html:not(.js) .rise{opacity:1;transform:none}
         <p class="kicker rise">Monitoring, evaluation and research for development programmes in Nigeria</p>
         <h1 class="rise">I turn programme data into evidence that teams, donors and government act on.</h1>
         <div class="rise">
-          <p class="lede">In 2026 that has meant leading the field team for the Nigeria arm of a UNICEF and WFP study on child malnutrition, co-creating WimBiz's organisation-wide monitoring and evaluation framework, and training the field team for WFP's independent monitoring in Northeast and Northwest Nigeria.</p>
+          <p class="lede">In 2026 that has meant recruiting and training the field team for the Nigeria arm of a UNICEF and WFP study on child malnutrition, building the qualitative analysis behind its findings, co-creating WimBiz's monitoring and evaluation framework and the dashboards that run it, and bringing funders and fund managers into Nigeria's impact investment market study.</p>
           <p class="lede">I build systems that take routine work off people's hands, including one that turns interview recordings into checked transcripts and translations in any language. What follows is the work itself, with the images to show it.</p>
         </div>
       </div>
@@ -418,14 +425,14 @@ html:not(.js) .rise{opacity:1;transform:none}
       <li>
         <h3>Monitoring frameworks with the data flow designed in</h3>
         <div>
-          <p>A framework only works if its data can move from collection to reporting and use. I co-created WimBiz's organisation-wide framework with a team of researchers, and I own its analysis and its data pipeline.</p>
+          <p>A framework only works if its data can move from collection to reporting and use. I co-created WimBiz's organisation-wide framework with a team of researchers, built the dashboards that track every pillar's indicators, and trained WimBiz's own team to run them.</p>
           <a class="see" href="#wimbiz">See the WimBiz framework</a>
         </div>
       </li>
       <li>
         <h3>Analysis that holds up, written for the people who act on it</h3>
         <div>
-          <p>Every figure is traced to its source and graded for confidence. I led the analysis of a national malaria survey and co-authored the report whose pricing recommendations the National Malaria Elimination Programme took up.</p>
+          <p>Every figure is traced to its source and graded for confidence. I contributed to the analysis and report of a national malaria market survey whose pricing recommendations the National Malaria Elimination Programme took up.</p>
           <a class="see" href="#research">See the research</a>
         </div>
       </li>
@@ -527,13 +534,13 @@ html:not(.js) .rise{opacity:1;transform:none}
     <article class="eng" id="jasw">
       <div class="side">
         <div><b>UNICEF and WFP</b>Joint Action to Stop Wasting</div>
-        <div><b>Field lead and trainer</b></div>
-        <div><b>2026</b>Reporting due December 2026</div>
+        <div><b>Field team recruitment and training, qualitative analysis</b></div>
+        <div><b>2026</b>Findings report final, November 2026</div>
         <div class="tag">Katsina State</div>
       </div>
       <div class="body">
         <h3>How UNICEF and WFP's joint approach to child malnutrition works in practice</h3>
-        <p>The Nigeria arm of a five-country study asking what has been changed on the ground and what could work better. I recruited and trained the field team, and I now oversee its data collection.</p>
+        <p>The Nigeria arm of a five-country study asking what has been changed on the ground and what could work better. I recruited and trained the field team, supported them remotely through data collection, and built the system that analysed what they gathered.</p>
 
         <div class="shots photos">
           <figure class="ph">
@@ -566,10 +573,10 @@ html:not(.js) .rise{opacity:1;transform:none}
         <ul class="dots">
           <li>Trained six enumerators and a supervisor to run key informant interviews and focus group discussions, with a step-by-step guide to interviewing and a field brief I prepared.</li>
           <li>Tested the team before and after training, then went back over weak spots such as probing with refresher lessons and quizzes on WhatsApp.</li>
-          <li>Ran the pilot on 8 October 2026 to test the tools, team pairings, recording and timing, then led the team on site into fieldwork, taking part in key informant interviews.</li>
-          <li>Built the transcription system above and an automated contracting system for the team, prepared the field budget and write the progress updates.</li>
+          <li>Built the Innovision Qualitative Analysis System for coding the focus group discussions and key informant interviews side by side and weighing the evidence against each evaluation question. The coding pilot was approved without correction.</li>
+          <li>Built the transcription system above and an automated contracting system for the team, prepared the field budget and wrote the progress updates.</li>
         </ul>
-        <div class="tools"><span>Key informant interviews</span><span>Focus group discussions</span><span>Enumerator training</span><span>Consent and child protection</span></div>
+        <div class="tools"><span>Key informant interviews</span><span>Focus group discussions</span><span>Enumerator training</span><span>Qualitative analysis</span><span>Consent and child protection</span></div>
       </div>
     </article>
 
@@ -578,11 +585,11 @@ html:not(.js) .rise{opacity:1;transform:none}
       <div class="side">
         <div><b>WimBiz</b>Women in Management, Business and Public Service</div>
         <div><b>Research and data analyst consultant</b></div>
-        <div><b>2026</b>Framework submitted September 2026</div>
+        <div><b>2026</b>Framework September 2026, dashboards handed over December 2026</div>
         <div class="tag">Organisation-wide</div>
       </div>
       <div class="body">
-        <h3>A monitoring and evaluation framework to measure outcomes and long-term impact</h3>
+        <h3>A monitoring and evaluation framework, and the dashboards that run it</h3>
 
         <figure class="ph wide shot-single">
           <a class="pic" href="assets/wimbiz-stakeholders.jpg" target="_blank" rel="noopener">
@@ -595,8 +602,24 @@ html:not(.js) .rise{opacity:1;transform:none}
         <ul class="dots">
           <li>I co-created the framework with a team of researchers and help monitor it. I own the analysis and the data pipeline behind its data strategy.</li>
           <li>The framework brings together a theory of change, a results framework with SMART indicators and disaggregation, a monitoring plan, data flows and feedback loops, and the tools, templates and dashboards staff will use.</li>
+          <li>I designed and built the dashboards: a data entry workbook feeding live views of appointments, survey response, targets met and the status of each pillar's indicators.</li>
+          <li>On 14 December 2026 I led the capacity-building and handover session, training WimBiz's technical team to enter data, read the results for each pillar and manage the dashboards themselves.</li>
         </ul>
-        <div class="tools"><span>Theory of change</span><span>Results framework</span><span>SMART indicators</span><span>Data pipeline</span><span>Disaggregation</span></div>
+        <div class="shots row narrow">
+          <figure style="--r:1;--ar:9/16">
+            <a class="pic" href="assets/wimbiz-dashboard-training.jpg" target="_blank" rel="noopener">
+              <img src="assets/wimbiz-dashboard-training.jpg" alt="Anthony Micheal Idedia beside a screen showing the WimBiz M&amp;E dashboard" loading="lazy" width="720" height="1280">
+            </a>
+            <figcaption>With the dashboard at the handover, 14 December 2026.</figcaption>
+          </figure>
+          <figure style="--r:1;--ar:9/16">
+            <div class="pic">
+              <video src="assets/wimbiz-dashboard-session.mp4" poster="assets/wimbiz-dashboard-session-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Anthony Micheal Idedia presenting Running the WimBiz M&amp;E Dashboard to WimBiz staff"></video>
+            </div>
+            <figcaption>Training WimBiz's team on running the dashboard.</figcaption>
+          </figure>
+        </div>
+        <div class="tools"><span>Theory of change</span><span>Results framework</span><span>SMART indicators</span><span>Data pipeline</span><span>Disaggregation</span><span>Looker Studio</span><span>Capacity building</span></div>
       </div>
     </article>
 
@@ -604,20 +627,20 @@ html:not(.js) .rise{opacity:1;transform:none}
     <article class="eng" id="wfp">
       <div class="side">
         <div><b>World Food Programme</b></div>
-        <div><b>Field team recruitment and training</b></div>
+        <div><b>Field team recruitment and registration system</b></div>
         <div><b>2026</b>In the field from October 2026</div>
         <div class="tag">Northeast and Northwest</div>
       </div>
       <div class="body">
         <h3>Independent monitoring of WFP operations in Northeast and Northwest Nigeria</h3>
-        <p>Independent checks that WFP-funded operations are delivering what they should. I recruited the field team and trained them before deployment, and I take part in the monitoring directly.</p>
+        <p>Independent checks that WFP-funded operations are delivering what they should. I built the enumerator registration system, one form feeding six state rosters with duplicate checks, and recruited the field team across Northeast and Northwest Nigeria.</p>
         <figure class="ph wide shot-single">
           <a class="pic" href="assets/wfp-tpm-training.jpg" target="_blank" rel="noopener">
             <img src="assets/wfp-tpm-training.jpg" alt="The WFP monitoring field team in a training session" loading="lazy" width="903" height="602">
           </a>
-          <figcaption>Training the monitoring team before deployment.</figcaption>
+          <figcaption>The monitoring team in training before deployment.</figcaption>
         </figure>
-        <div class="tools"><span>Third-party monitoring</span><span>Enumerator recruitment</span><span>Enumerator training</span></div>
+        <div class="tools"><span>Third-party monitoring</span><span>Enumerator recruitment</span><span>Registration system</span></div>
       </div>
     </article>
 
@@ -636,14 +659,29 @@ html:not(.js) .rise{opacity:1;transform:none}
           <li>Set the rules for what counts, so money committed, money paid out and money under management are never confused with one another.</li>
           <li>Found and fixed serious faults in the dataset I inherited: deals counted twice, different kinds of capital mixed together, dates that did not line up, and a currency conversion method that would have badly distorted the figures for Nigerian institutions.</li>
           <li>Built the system that collects data directly from 158 organisations, through a 42-question form that only asks each respondent what applies to them.</li>
+          <li>At IIF's 9th Annual Convening on Impact Investing in November 2026, I met funders and fund managers, explained the market study and encouraged them to take part. Many pledged to, several have since sent their data, and I follow up with each of them.</li>
         </ul>
+        <div class="shots row">
+          <figure style="--r:0.75;--ar:3/4">
+            <a class="pic" href="assets/iif-convening-team.jpg" target="_blank" rel="noopener">
+              <img style="object-position:50% 38%" src="assets/iif-convening-team.jpg" alt="Anthony Micheal Idedia with colleagues at the 9th Annual Convening on Impact Investing" loading="lazy" width="1000" height="1778">
+            </a>
+            <figcaption>At the 9th Annual Convening on Impact Investing, November 2026.</figcaption>
+          </figure>
+          <figure style="--r:1.778;--ar:16/9">
+            <a class="pic" href="assets/iif-convening-table.jpg" target="_blank" rel="noopener">
+              <img src="assets/iif-convening-table.jpg" alt="Anthony Micheal Idedia with participants at a table during the convening" loading="lazy" width="1600" height="900">
+            </a>
+            <figcaption>With participants at the convening, themed Building enterprises, unlocking investment.</figcaption>
+          </figure>
+        </div>
         <figure class="shot-single">
           <a class="pic" href="assets/typeform-logic-map.png" target="_blank" rel="noopener">
             <img src="assets/typeform-logic-map.png" alt="Branching logic map for the impact investment data collection form" loading="lazy" width="1033" height="414">
           </a>
           <figcaption>The form's logic map. Each respondent is routed only to the questions that apply to them.</figcaption>
         </figure>
-        <div class="tools"><span>Python</span><span>Typeform</span><span>n8n</span><span>Google Sheets</span><span>Data quality rules</span></div>
+        <div class="tools"><span>Python</span><span>Typeform</span><span>n8n</span><span>Google Sheets</span><span>Data quality rules</span><span>Stakeholder engagement</span></div>
       </div>
     </article>
   </section>
@@ -712,7 +750,7 @@ html:not(.js) .rise{opacity:1;transform:none}
       <div>
         <h3>Nationwide malaria market survey</h3>
         <p class="meta">Malaria Consortium and the National Malaria Elimination Programme, 2018 to 2025 series</p>
-        <p>Led the analysis of a national survey of 6,000 households and retail outlets across all six geopolitical zones, and co-authored the policy report whose pricing recommendations NMEP took up. Merged 15 or more survey rounds covering 1,800 people from 2018 to 2024 into a single dataset for the trend analysis.</p>
+        <p>Contributed to the analysis of a national survey of 6,000 households and retail outlets across all six geopolitical zones, and to the policy report whose pricing recommendations NMEP took up, including merging 15 or more survey rounds from 2018 to 2024 into a single dataset for the trend analysis.</p>
       </div>
     </div>
 
